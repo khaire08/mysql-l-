@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MySQL Learning</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <h1>MySQL Learning</h1>
+      <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#materi">Materi</a>
+        <a href="#latihan">Latihan</a>
+        <a href="#tentang">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="container">
+        <h2>Belajar Database MySQL</h2>
+        <p>Website sederhana untuk mengenal database dan mempelajari perintah dasar SQL.</p>
+        <a class="button" href="#materi">Mulai Belajar</a>
+      </div>
+    </section>
+
+    <section id="materi" class="section container">
+      <h2>Materi Pembelajaran</h2>
+      <p class="intro">Pilih materi untuk membaca penjelasan dan contoh perintah SQL.</p>
+      <div class="layout">
+        <div id="daftarMateri" class="materi-list" aria-label="Daftar materi"></div>
+        <article class="materi-detail">
+          <h3 id="judulMateri">Pengenalan MySQL</h3>
+          <div id="isiMateri">
+            <p>MySQL adalah sistem manajemen database yang digunakan untuk menyimpan dan mengelola data.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="latihan" class="section latihan">
+      <div class="container">
+        <h2>Latihan Singkat</h2>
+        <p>Apa perintah SQL yang digunakan untuk menampilkan data dari tabel?</p>
+        <div class="pilihan">
+          <button class="jawaban" data-benar="false">INSERT</button>
+          <button class="jawaban" data-benar="true">SELECT</button>
+          <button class="jawaban" data-benar="false">DELETE</button>
+        </div>
+        <p id="hasilKuis" class="hasil" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="tentang" class="section container tentang">
+      <h2>Tentang Website</h2>
+      <p>MySQL Learning dibuat sebagai media pembelajaran dasar database. Website ini menggunakan HTML, CSS, dan JavaScript.</p>
+      <p class="catatan">Materi dapat dikembangkan lagi sesuai kebutuhan pembelajaran.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>MySQL Learning | Proyek Akhir RPL</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
